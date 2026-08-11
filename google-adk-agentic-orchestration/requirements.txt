@@ -1,0 +1,8 @@
+google-adk==2.6.3
+
+# MCP support. ADK 2.6.3 imports `mcp.shared.session`, which moved in mcp 2.x —
+# installing the latest breaks McpToolset at import time. Pinned deliberately.
+mcp==1.29.0
+
+pydantic==2.13.4
+pytest==9.1.1

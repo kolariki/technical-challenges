@@ -2,6 +2,14 @@
 
 Live coding challenges and technical exercises, one folder per challenge.
 
+## Projects
+
+- **[google-adk-agentic-orchestration](google-adk-agentic-orchestration/)** — an
+  orchestration layer on Google ADK: coordinator plus specialist sub-agents, a
+  deterministic dispatcher (schema validation, permission scoping,
+  exactly-once, audit trail), MCP connectors, and a segmented eval suite wired
+  as a release gate.
+
 ## Structure
 
 Each challenge lives in its own directory with:

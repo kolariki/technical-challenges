@@ -13,3 +13,6 @@ venv/
 .env
 .env.*
 .DS_Store
+
+# Templates carry placeholders only and are meant to be committed
+!.env.example
